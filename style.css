@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: hsl(218, 23%, 16%);
+  color: hsl(193, 38%, 86%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: hsl(217, 19%, 24%);
+  padding: 2.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1em;
+  text-align: center;
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  min-height: 300px;
+  box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.1);
+}
+
+.advice-id {
+  color: hsl(150, 100%, 66%);
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.advice-container {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: 800;
+}
+
+.advice-container .place-holder {
+  font-size: 1.1rem;
+  color: hsl(217, 19%, 38%);
+}
+
+.divider {
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+#new-advice-button {
+  background-color: hsl(150, 100%, 66%);
+  border: none;
+  padding: 1.1em;
+  border-radius: 50%;
+  cursor: pointer;
+  position: absolute;
+  bottom: -25px;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+#new-advice-button:hover {
+  box-shadow: 0 0 25px 5px rgba(150, 255, 200, 0.7);
+  transform: translateY(-3px);
+}
+
+#new-advice-button img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 2em;
+  }
+  .container {
+    padding: 2em;
+  }
+}
